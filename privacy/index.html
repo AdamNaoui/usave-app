@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>USave Privacy Policy</title>
+<meta name="description" content="USave Privacy Policy">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F0F0E">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="USave Privacy Policy">
+<meta property="og:description" content="USave Privacy Policy">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="../" aria-label="USave home"><img src="../assets/icon.png" width="40" height="40" alt="">USave</a>
+  <nav class="seg" aria-label="Language"><span aria-current="true">EN</span><a href="../fr/confidentialite/" lang="fr" hreflang="fr">FR</a></nav>
+</header>
+<main id="main">
+  <p class="eyebrow">USave</p>
+  <h1>USave Privacy Policy</h1>
+  <p class="dates">Effective date: December 1, 2026 · Last updated: December 1, 2026</p>
+  <div class="prose">
+<h2><span class="n">1</span>Who we are</h2>
+<p>USave is an iPhone app (iOS 18 or later) for household budgeting. It is published by Agence Callnext Inc., a company in Quebec, Canada ("we", "us").</p>
+<ul><li>Address: Québec, Canada</li><li>Contact: <a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a></li><li>Person responsible for the protection of personal information: the President of Agence Callnext Inc.</li></ul>
+<p>This policy explains what information USave handles, where it goes and why. It applies to the USave app (bundle identifier com.callnext.usave).</p>
+<h2><span class="n">2</span>Summary</h2>
+<div class="table"><table><thead><tr><th>What</th><th>Where it goes</th><th>Why</th></tr></thead><tbody><tr><td>Your budget data: expenses, income, categories, budgets, goals, names typed for bill splits, receipt photos, household name, display name</td><td>Your device and your own iCloud (Apple CloudKit private database). We cannot read it.</td><td>To run the app and keep your devices in sync</td></tr><tr><td>Shared household data</td><td>Synced by Apple's iCloud sharing to the people you invite. Expenses marked private are never shared.</td><td>To let a household share one budget</td></tr><tr><td>Your question and a short summary of budget figures ("Ask USave"), or a receipt photo ("Scan"), only if you accept the AI consent screen</td><td>Our backend (Supabase, Canada (Central)), then Anthropic (United States), then back to you. Not stored by us.</td><td>To answer your question or read your receipt</td></tr><tr><td>Install registration, only when AI is used: random install identifier, Apple proof of genuine install, proof of subscription if any</td><td>Our backend</td><td>To allow AI features and prevent abuse</td></tr><tr><td>Currency codes and a date, when you add an expense in another currency</td><td>Frankfurter exchange-rate service (api.frankfurter.dev)</td><td>To convert with the day's exchange rate</td></tr></tbody></table></div>
+<p>We do not have accounts, sign-up or your email. We do not show advertising. We do not use analytics SDKs. We do not track you across apps.</p>
+<h2><span class="n">3</span>Data that stays with you</h2>
+<p>Your budget data is stored on your device and in your own iCloud account (Apple CloudKit private database). This includes:</p>
+<ul><li>expenses and income</li><li>categories, monthly budgets and savings goals</li><li>names you type to split a bill, and who owes you</li><li>receipt photos</li><li>household name and display name</li></ul>
+<p>We do not receive this data and we cannot read it. Apple handles iCloud under its own terms and privacy policy.</p>
+<h2><span class="n">4</span>Optional AI features</h2>
+<p>AI features are off until you accept a consent screen. You can use USave without ever accepting. In that case the app answers on your device.</p>
+<p>If you accept:</p>
+<ul><li>"Ask USave" sends your typed question and a short summary of budget figures.</li><li>"Scan" sends the receipt photo you chose.</li></ul>
+<p>These go to our backend, hosted on Supabase in the region Canada (Central). The backend forwards them to Anthropic, which provides the Claude models that produce the answer. The answer comes back to your device.</p>
+<p>Our backend does not store your question, the summary, the photo or the answer. It keeps only daily usage counters.</p>
+<p>Anthropic is located in the United States. Anthropic processes this data under its commercial terms: it does not use it to train its models, and it keeps it only for a limited period before deleting it. Its current retention periods are published in Anthropic's Privacy Center (<a href="https://privacy.anthropic.com">privacy.anthropic.com</a>).</p>
+<p>Do not type or photograph information you do not want sent to these services.</p>
+<h2><span class="n">5</span>Install registration and abuse prevention</h2>
+<p>Only when you use an AI feature, the app registers your install with our backend. It sends:</p>
+<ul><li>a random install identifier</li><li>Apple's proof that the app is a genuine install (StoreKit app transaction)</li><li>proof of an active subscription, if you have one</li></ul>
+<p>Our backend stores:</p>
+<ul><li>the install identifier</li><li>a hash of the access token it issues to your install</li><li>a hash of Apple's app transaction identifier</li><li>your plan (free or premium) and the subscription expiry date</li></ul>
+<p>To prevent abuse, it also keeps short-lived counters keyed by a hash of your IP address. These counters are deleted after about two days.</p>
+<h2><span class="n">6</span>Purchases</h2>
+<p>A subscription called "USave Premium" (monthly and yearly, with higher daily AI limits) is planned. It is not available in this version.</p>
+<p>If offered, Apple handles the purchase and payment. We receive only proof of purchase. We never see your payment card details.</p>
+<h2><span class="n">7</span>Exchange rates</h2>
+<p>When you add or edit an expense in another currency, the app asks a public exchange-rate service, Frankfurter (api.frankfurter.dev). The request contains two currency codes and a date. As with any web request, your device's IP address reaches that service. We do not send any other information.</p>
+<h2><span class="n">8</span>Bank connections (if and when bank connections are offered)</h2>
+<p>This section applies only if and when bank connections are offered in USave. They are not part of the first App Store version.</p>
+<p>If offered, bank connections work through Plaid:</p>
+<ul><li>You sign in on Plaid's own screen. USave never sees your bank credentials.</li><li>Access is read-only. It covers account names, balances and transactions.</li><li>Our backend keeps one encrypted access token per connection.</li><li>Balances are kept on your device.</li><li>You can disconnect at any time.</li></ul>
+<p>Plaid's own privacy policy applies to what it collects. It is available at <a href="https://plaid.com/legal">plaid.com/legal</a>.</p>
+<h2><span class="n">9</span>Permissions</h2>
+<ul><li>Camera: used only to scan a receipt you choose to scan.</li><li>Photo library: used only to let you pick a receipt photo.</li></ul>
+<p>You can refuse or change these permissions in iOS Settings. You can also type an expense by hand.</p>
+<h2><span class="n">10</span>Sharing with household members</h2>
+<p>A household can have one or several people sharing one budget through iCloud. When you invite someone, the shared part of your data is synced to them through Apple's iCloud sharing.</p>
+<ul><li>Expenses you mark as private are never shared.</li><li>People you invite can see the shared data, including names and amounts. Invite only people you trust.</li><li>You can stop sharing in the app or in your iCloud settings.</li></ul>
+<h2><span class="n">11</span>Transfers outside Quebec and Canada</h2>
+<p>Some of your information can leave Quebec or Canada:</p>
+<ul><li>Apple stores iCloud data in places Apple chooses, under its own terms.</li><li>If you use AI features, your question, summary or photo is processed by Anthropic in the United States, after passing through our backend in Canada.</li><li>Frankfurter receives your IP address with each exchange-rate request. We do not control where its servers are located.</li></ul>
+<p>We limit these transfers to the minimum described in this policy. Laws in other countries may give less protection than Quebec law.</p>
+<h2><span class="n">12</span>Retention</h2>
+<ul><li>Budget data: stays on your device and in your iCloud until you delete it.</li><li>AI questions, summaries, photos and answers: not stored by our backend.</li><li>Daily usage counters: about 40 days.</li><li>Install record (identifier, token hash, app transaction hash, plan, expiry): kept until you ask us to delete it.</li><li>IP-address-hash counters: about two days.</li><li>Anthropic and Frankfurter: set by their own policies, mentioned above.</li></ul>
+<h2><span class="n">13</span>Security</h2>
+<ul><li>Data sent between the app and our backend uses HTTPS.</li><li>The backend stores only hashes of access tokens and of Apple's transaction identifier.</li><li>If bank connections are offered, access tokens are stored encrypted.</li><li>Your data on the device is protected by iOS, including your passcode and device encryption. Keep your device and iCloud account secure.</li></ul>
+<p>No system is fully secure. If a confidentiality incident presents a risk of serious injury, we will notify you and the Commission d'accès à l'information du Québec as the law requires.</p>
+<h2><span class="n">14</span>Your rights and how to exercise them</h2>
+<p>Under Quebec's Act respecting the protection of personal information in the private sector (Law 25) and Canada's PIPEDA, you can:</p>
+<ul><li>ask whether we hold personal information about you and get access to it</li><li>ask us to correct inaccurate information</li><li>withdraw your consent, for example by not accepting or by turning off AI features</li><li>ask us to delete information we hold about you</li></ul>
+<p>How to delete data:</p>
+<ul><li>In the app, go to Settings and choose "Erase all data".</li><li>Deleting the app removes the data on your device.</li><li>iCloud data is managed in your iCloud settings on your device.</li><li>To delete the install record held by our backend, contact us at <a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a>.</li></ul>
+<p>To exercise a right, write to <a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a> or to the person responsible: the President of Agence Callnext Inc. We will answer within 30 days.</p>
+<p>If you are not satisfied, you can file a complaint with the Commission d'accès à l'information du Québec (<a href="https://www.cai.gouv.qc.ca">cai.gouv.qc.ca</a>) or, for federal matters, the Office of the Privacy Commissioner of Canada.</p>
+<h2><span class="n">15</span>Users elsewhere</h2>
+<p>If you live outside Quebec or Canada, you may have other rights under your local law, such as access, correction, deletion or objection. Contact us at <a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a> and we will respond as the law of your place of residence requires.</p>
+<h2><span class="n">16</span>Children</h2>
+<p>USave is not directed to children. We do not knowingly collect personal information from children under 14. If you believe a child has used AI features, contact us at <a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a>.</p>
+<h2><span class="n">17</span>Changes to this policy</h2>
+<p>We may update this policy. We will change the "Last updated" date. For important changes we will tell you in the app or by other suitable means before they apply.</p>
+<h2><span class="n">18</span>Contact</h2>
+<p>Agence Callnext Inc.<br>Québec, Canada<br><a href="mailto:call.nxt.app@gmail.com">call.nxt.app@gmail.com</a><br>Person responsible for the protection of personal information: the President of Agence Callnext Inc.</p>
+  </div>
+</main>
+<footer class="wrap"><span>© 2026 Agence Callnext Inc.</span></footer>
+</body>
+</html>
